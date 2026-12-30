@@ -3,8 +3,38 @@ body {
     background: #f1f5f9;
     text-align: center;
     padding: 50px;
+    color: #334155;
 }
 
 h1 {
-    color: steelblue;
+    color: #2563eb;
+    font-size: 36px;
+}
+
+.tentang, .menu {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+h2 {
+    color: #1d4ed8;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
+
+a {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
 }
